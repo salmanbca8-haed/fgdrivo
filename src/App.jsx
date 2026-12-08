@@ -8,7 +8,7 @@ import './campaign.css'
 gsap.registerPlugin(ScrollTrigger)
 
 const copyrightYear = new Date().getFullYear()
-const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`
+const publicAsset = (path) => new URL(`${import.meta.env.BASE_URL}${path}`, window.location.href).href
 
 const navItems = [['Home', 'home'], ['About', 'about'], ['Services', 'services'], ['Why FG DRIVO', 'why'], ['Our Vision', 'vision'], ['Contact', 'contact']]
 
