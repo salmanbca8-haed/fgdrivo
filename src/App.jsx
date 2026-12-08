@@ -283,8 +283,8 @@ function App() {
           <div className="contact__heading" data-reveal><p className="kicker">Get in touch</p><h2>LET'S MOVE<br /><em>FORWARD.</em></h2></div>
           <div className="contact__grid">
             <div className="contact__details" data-reveal>
-              <div><span>Email</span><a href="mailto:hello@fgdrivo.com">hello@fgdrivo.com</a></div><div><span>Phone</span><a href="tel:+0000000000">+00 000 000 000</a></div>
-              <div><span>Location</span><p>Location to be confirmed</p></div>
+              <div><span>Email</span><a href="mailto:hello@fgdrivo.com">fuglide@gmail.com</a></div><div><span>Phone</span><a href="tel:+0000000000">+00 000 000 000</a></div>
+              <div><span>Location</span><p>RMV complex , Palani Road , Dindigul</p></div>
               <div className="contact__social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">LI</a><a href="#" aria-label="Facebook">FB</a></div>
             </div>
             <form className="contact__form" onSubmit={handleSubmit} data-reveal noValidate>
