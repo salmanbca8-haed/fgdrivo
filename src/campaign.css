@@ -59,7 +59,7 @@ h3,
   position: absolute;
   z-index: 0;
   inset: 0;
-  background-image: url('/images/landing_page_background.png');
+  background-image: var(--hero-background);
   background-repeat: no-repeat;
   background-size: auto 155%;
   background-position: center 72%;

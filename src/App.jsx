@@ -8,6 +8,7 @@ import './campaign.css'
 gsap.registerPlugin(ScrollTrigger)
 
 const copyrightYear = new Date().getFullYear()
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`
 
 const navItems = [['Home', 'home'], ['About', 'about'], ['Services', 'services'], ['Why FG DRIVO', 'why'], ['Our Vision', 'vision'], ['Contact', 'contact']]
 
@@ -29,7 +30,7 @@ function BrandMark({ light = false }) {
   return (
     <img
       className={`brand-mark ${light ? 'brand-mark--light' : ''}`}
-      src="/images/brand/fg-drivo-logo-transparent.png"
+      src={publicAsset('images/brand/fg-drivo-logo-transparent.png')}
       alt="FG DRIVO"
       loading="eager"
       decoding="async"
@@ -53,7 +54,7 @@ function Vehicle() {
   return (
     <img
       className="journey-car__image"
-      src="/images/car.png"
+      src={publicAsset('images/car.png')}
       alt=""
       draggable="false"
       decoding="async"
@@ -190,7 +191,11 @@ function App() {
 
       <main>
         <section id="home" className="hero">
-          <div className="hero__background" aria-hidden="true" />
+          <div
+            className="hero__background"
+            style={{ '--hero-background': `url("${publicAsset('images/landing_page_background.png')}")` }}
+            aria-hidden="true"
+          />
           <div className="hero__content">
             <p className="hero__eyebrow"><span /> A FU-GLIDE TRANSPORT SERVICE</p>
             <h1 className="hero__title"><span className="hero__line">YOUR JOURNEY.</span><span className="hero__line">OUR RESPONSIBILITY.</span></h1>
@@ -262,7 +267,7 @@ function App() {
         <section id="connection" className="connection section">
           <div className="connection__heading" data-reveal><p className="kicker">The FG DRIVO network</p><h2>AN INITIATIVE<br /><em>BY FU-GLIDE.</em></h2></div>
           <div className="connection__brands" data-reveal>
-            <div className="connection__brand connection__brand--fuglide"><img className="fuglide-logo" src="/images/brand/fuglide_logo.png" alt="FU-GLIDE" loading="lazy" decoding="async" /><small>Innovation Intelligence Network</small></div>
+            <div className="connection__brand connection__brand--fuglide"><img className="fuglide-logo" src={publicAsset('images/brand/fuglide_logo.png')} alt="FU-GLIDE" loading="lazy" decoding="async" /><small>Innovation Intelligence Network</small></div>
             <div className="connection__line"><span className="connection__dot" /></div><div className="connection__brand connection__brand--drivo"><BrandMark /><small>Mobility initiative</small></div>
           </div>
           <p className="connection__copy" data-reveal>FG DRIVO is a mobility initiative under FU-GLIDE Innovation Intelligence Network, reflecting a commitment to innovative ideas and meaningful opportunities.</p>
