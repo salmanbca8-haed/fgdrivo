@@ -283,13 +283,13 @@ function App() {
           <div className="contact__heading" data-reveal><p className="kicker">Get in touch</p><h2>LET'S MOVE<br /><em>FORWARD.</em></h2></div>
           <div className="contact__grid">
             <div className="contact__details" data-reveal>
-              <div><span>Email</span><a href="mailto:hello@fgdrivo.com">fuglide@gmail.com</a></div><div><span>Phone</span><a href="tel:+0000000000">+00 000 000 000</a></div>
+              <div><span>Email</span><a href="mailto:hello@fgdrivo.com">fuglide@gmail.com</a></div><div><span>Phone</span><a href="tel:+917550065583">+91 7550 065 583</a></div>
               <div><span>Location</span><p>RMV complex , Palani Road , Dindigul</p></div>
               <div className="contact__social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">LI</a><a href="#" aria-label="Facebook">FB</a></div>
             </div>
             <form className="contact__form" onSubmit={handleSubmit} data-reveal noValidate>
               <label><span>Name</span><input name="name" type="text" placeholder="Your name" /></label>
-              <label><span>Phone number</span><input name="phone" type="tel" placeholder="+00 000 000 000" /></label>
+              <label><span>Phone number</span><input name="phone" type="tel" placeholder="Contact number" /></label>
               <label><span>Email address</span><input name="email" type="email" placeholder="you@example.com" /></label>
               <label><span>Message</span><textarea name="message" rows="3" placeholder="How can we move forward?" /></label>
               <button className="button button--primary" type="submit">Send enquiry <ArrowRight size={18} /></button>
