@@ -302,7 +302,7 @@ function App() {
       <footer className="footer">
         <div className="footer__main"><div className="footer__brand"><BrandMark light /><p>FG DRIVO – A mobility initiative by FU-GLIDE Innovation Intelligence Network.</p></div>
           <nav aria-label="Footer navigation">{navItems.map(([label, id]) => <button key={id} onClick={() => scrollTo(id)}>{label}</button>)}</nav>
-          <div className="footer__contact"><a href="mailto:hello@fgdrivo.com">hello@fgdrivo.com</a><a href="tel:+0000000000">+00 000 000 000</a></div>
+          <div className="footer__contact"><a href="mailto:hello@fgdrivo.com">fuglide@gmail.com</a><a href="tel:+917550065583">+91 7550 065 583</a></div>
         </div>
         <div className="footer__bottom"><p>© {copyrightYear} FG DRIVO. All rights reserved.</p><p>Under <strong>FU-GLIDE Innovation Intelligence Network</strong></p></div>
       </footer>
