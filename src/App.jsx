@@ -193,7 +193,7 @@ function App() {
         <section id="home" className="hero">
           <div
             className="hero__background"
-            style={{ '--hero-background': `url("${publicAsset('images/landing_page_background.png')}")` }}
+            style={{ '--hero-background': `url("${publicAsset('images/landing_page_background1.png')}")` }}
             aria-hidden="true"
           />
           <div className="hero__content">
@@ -283,7 +283,7 @@ function App() {
           <div className="contact__heading" data-reveal><p className="kicker">Get in touch</p><h2>LET'S MOVE<br /><em>FORWARD.</em></h2></div>
           <div className="contact__grid">
             <div className="contact__details" data-reveal>
-              <div><span>Email</span><a href="mailto:hello@fgdrivo.com">fuglide@gmail.com</a></div><div><span>Phone</span><a href="tel:+917550065583">+91 7550 065 583</a></div>
+              <div><span>Email</span><a href="mailto:fuglide@gmail.com">fuglide@gmail.com</a></div><div><span>Phone</span><a href="tel:+917550065583">+91 7550 065 583</a></div>
               <div><span>Location</span><p>RMV complex , Palani Road , Dindigul</p></div>
               <div className="contact__social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">LI</a><a href="#" aria-label="Facebook">FB</a></div>
             </div>
